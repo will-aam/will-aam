@@ -80,5 +80,7 @@ I'm **William Mendes**, from Brazil 🇧🇷. Currently pursuing a degree in **A
   <img src="https://cdn.simpleicons.org/nodedotjs/E53935" width="36" height="36" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/prisma/E53935" width="36" height="36" alt="Prisma" title="Prisma" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/postgresql/E53935" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/E53935" width="36" height="36" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.simpleicons.org/mysql/E53935" width="36" height="36" alt="MySQL" title="MySQL" />&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/mdi/microsoft-excel.svg?color=%23E53935" width="36" height="36" alt="Excel" title="Excel" />&nbsp;&nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23E53935" width="36" height="36" alt="Power BI" title="Power BI" />
 </p>

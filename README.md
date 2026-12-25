@@ -11,8 +11,6 @@
 
 I'm **William Mendes**, from Brazil 🇧🇷. Currently pursuing a degree in **Analysis and Systems Development (ADS)**, blending **Full Stack Development** with **Data Analysis** to build high-impact solutions.
 
-> **The city is broken.** _We are the code that fixes it..._
-
 - 💻 **Focus:** **Data Analysis** & **Full Stack Development**
 - 🎓 **Education:** Analysis and Systems Development (**ADS**)
 - 🚀 **Goal:** Solidifying my career in tech by building scalable, data-driven solutions
